@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+_site/
+.superpowers/
+*.doc
+*.docx
+*.pdf
+*.bundle
+*backup*/
